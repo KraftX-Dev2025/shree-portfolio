@@ -34,7 +34,7 @@ window.PERSONA = {
     "29 parts runs in one Robocon season.",
     "Training since 2018. Finished 75 Hard."
   ],
-  askAbout: "Building from zero, AI twins, or holding a room for 19 minutes.",
+  askAbout: "Building from zero, AI twins, or how to land a joke.",
   dontAsk: "His opinion on your deck past slide 10.",
   banter: "Never thought I'd end up in your Downloads folder too.",
   url: "shree-hypercurator-and-serial-chiller.vercel.app"
@@ -71,7 +71,7 @@ window.GRAPH = [
   { id: "kart", parent: "body", label: "Go-karting", note: "Flipped the leaderboard upside down." },
 
   { id: "founder", parent: "shree", label: "Founder", note: "Each brand started as a problem on a list of 1,000." },
-  { id: "kraftx", parent: "founder", label: "KraftX", note: "Started in 2023 with Prateek. Built for rebels who are also achievers." },
+  { id: "kraftx", parent: "founder", label: "KraftX", note: "Freelance first, official in Oct 2023 with Prateek. Built for rebels who are also achievers." },
   { id: "kxpeak", parent: "kraftx", label: "25 brains", note: "Pitched 25 people. Built the crew from them." },
   { id: "first5", parent: "kraftx", label: "First 5 clients", note: "Client one was a local medical store in Pune." },
   { id: "hc", parent: "founder", label: "Hypercurated", note: "Feed, community and events. Your data stays yours." },
@@ -89,7 +89,7 @@ window.GRAPH = [
   { id: "rentbrain", parent: "ai", label: "Rent your brain", note: "Rent your brain for intelligence." },
 
   { id: "stage", parent: "shree", label: "Stage", note: "I got a voice after 27 years." },
-  { id: "standup", parent: "stage", label: "Stand-up", note: "Held 250 people for 19 minutes." },
+  { id: "standup", parent: "stage", label: "Stand-up", note: "On stage since 2026." },
   { id: "rap", parent: "stage", label: "First rap", note: "A founder's story, in bars." },
   { id: "podcast", parent: "stage", label: "First podcast", note: "December 2025." },
   { id: "content", parent: "stage", label: "Content", note: "LinkedIn and reels took off in late 2025." },
@@ -118,19 +118,20 @@ window.CHAPTERS = [
   { years: "2017–2019", age: 0.82, act: "robocon", title: "Robocon: a robot that walks", diary: "Robocon 2019 banned wheels, so our 30-person team built a four-legged robot that walks like a horse and climbs a mountain. 29 parts runs across Pune, welding till 3 AM, and we made the nationals in Delhi.", boy: { face: "proud", line: "We built that." } },
   { years: "2020", age: 0.9, act: "gym", photo: "photos/story-gym.webp", caption: "gym · 2025", title: "Lockdown", diary: "Personal training, a diet, and patience. The habit stuck.", boy: { face: "shock", line: "He used to be the skinny one." } },
   { years: "2021–2022", age: 0.95, act: "corporate", title: "Cars and corporate", diary: "Graduated into a job in automobiles. Sneaker fests and cricket leagues on weekends. Learned how a big company runs.", boy: { face: "bored", line: "Nine to six, every day." } },
-  { years: "2023", age: 1, act: "leap", title: "The resignation", diary: "Resigned in 2023 and started KraftX with Prateek. Client one was a medical store in Pune.", boy: { face: "nervous", line: "He actually quit." } },
+  { years: "2023", age: 1, act: "leap", title: "The resignation", diary: "Resigned in 2023. Freelanced first, then made KraftX official with Prateek in October. Client one was a medical store in Pune.", boy: { face: "nervous", line: "He actually quit." } },
   { years: "2024", age: 1, act: "juggle", title: "1,000 problems", diary: "Listed 1,000 problems across industries and started building against them: Fish Tank, Hypercurated events. Finished 75 Hard.", boy: { face: "dizzy", line: "I've lost count of the companies." } },
   { years: "2025", age: 1, act: "content", photo: "photos/story-podcast.webp", caption: "first podcast · Dec 2025", title: "On camera", diary: "Built Ashwathhama, a personal AI system on Claude. Won a pickleball tournament. First rap, first podcast, and the posts took off.", boy: { face: "cheer", line: "He's recording again." } },
-  { years: "2026", age: 1, act: "standup", title: "Stand-up", diary: "One set. 250 people. 19 minutes.", boy: { face: "laugh", line: "Fine. He's funny." } },
+  { years: "2026", age: 1, act: "standup", title: "Stand-up", diary: "First stand-up sets. Comedy needs context on every topic and one step ahead of the room.", boy: { face: "laugh", line: "Fine. He's funny." } },
   { years: "Now", age: 1, act: "twin", title: "The twin", diary: "The kid on the crate saw every scene. He runs on my stories now. Ask him what you'd ask me.", boy: { face: "wink", line: "Questions go below." } }
 ];
 
 /* ---------- Projects ---------- */
 window.PROJECTS = [
-  { name: "KraftX", year: "2023–", kind: "Company", blurb: "Growth and venture studio for rebels who are also achievers. Engineering, ops, finance and legal under one roof.", tags: ["Founder", "Studio"], href: "https://www.kraftxworks.com" },
+  { name: "KraftX", year: "2023–", kind: "Company", blurb: "Growth and venture studio for rebels who are also achievers. Engineering, ops, finance and legal under one roof. Freelance first, official since Oct 2023.", tags: ["Founder", "Studio"], href: "https://www.kraftxworks.com" },
   { name: "Hypercurated", year: "2024–", kind: "Platform", blurb: "Feed, community and event hosting in one place, built on the idea that your data belongs to you.", tags: ["Consumer", "Community"], href: "https://www.hypercurated.space" },
   { name: "Ashwathhama", year: "2025", kind: "AI", blurb: "A personal AI system built on Claude. The twin on this site grew out of it.", tags: ["Claude", "Twin"], href: "https://ashwathhama.vercel.app" },
   { name: "Home agent", year: "2026", kind: "AI", blurb: "An agent on WhatsApp with a heartbeat and a sense layer. It runs the lights, speakers and alarms without a browser.", tags: ["Agents", "Automation"], href: "" },
+  { name: "AssistFit", year: "2019–21", kind: "Venture", blurb: "An early fitness startup: prototype, pitch deck and demo.", tags: ["Fitness", "Hardware"], href: "" },
   { name: "Great Urtuu", year: "2019", kind: "Robocon", blurb: "Wheels banned. Our team built a four-legged robot that walks like a horse and climbs a mountain, and took it to the nationals in Delhi.", tags: ["Hardware", "Team"], href: "" },
   { name: "Fish Tank", year: "2024", kind: "Format", blurb: "Business as entertainment. A launch format for founders.", tags: ["Events", "Founders"], href: "https://fish-tank-sigma.vercel.app" }
 ];
@@ -178,10 +179,10 @@ window.LINKS = [["t2", "t3"], ["t3", "t1"], ["t4", "t14"], ["t9", "t16"], ["t17"
 window.TWIN = {
   greeting: "I'm Shree's twin. I know the stories he leaves out of interviews. Ask about KraftX, Robocon, stand-up or AI.",
   intents: [
-    { k: ["kraftx", "kx", "company", "agency"], a: "KraftX started in 2023 with Prateek. The first six months tested whether your co-founder shows up. Client one was a local medical store in Pune. Since then, 54 products across 10 industries." },
+    { k: ["kraftx", "kx", "company", "agency"], a: "KraftX went official in October 2023 with Prateek, after a stretch of freelancing. The first six months tested whether your co-founder shows up. Client one was a local medical store in Pune. Since then, 54 products across 10 industries." },
     { k: ["hypercurated", "hc", "platform", "events"], a: "Hypercurated is feed, community and event hosting in one place. Your data stays yours, not the algorithm's." },
     { k: ["robot", "robocon", "lab", "mit"], a: "Robocon 2019, theme Great Urtuu. Wheels were banned, so our 30-member, five-branch team at MIT Pune built a four-legged robot that walks like a horse and climbs a mountain, plus a manual robot. I was in second-year Mechanical and made 29 parts runs across Pune that season: Bohri Ali, gear shops, welders. Lab till 3 AM, and we made the nationals in Delhi. It's where I learned how teams actually work." },
-    { k: ["standup", "stand-up", "comedy", "joke", "funny"], a: "250 people, 19 minutes, one set. Good comedy needs context on every topic and a step ahead of the room. Tell me your job if you want a roast." },
+    { k: ["standup", "stand-up", "comedy", "joke", "funny"], a: "Stand-up since 2026. Good comedy needs context on every topic and a step ahead of the room. Tell me your job if you want a roast." },
     { k: ["ai", "llm", "twin", "agent", "ashwathhama"], a: "In 2025 Shree built Ashwathhama, a personal AI system on Claude, then a home agent that runs on WhatsApp. Next: connecting everyone's digital twins." },
     { k: ["gym", "fitness", "75", "workout"], a: "Training since 2018. Finished 75 Hard. Ask about the diet, not the motivation." },
     { k: ["origami", "child", "kid", "school"], a: "Origami and paper barter in school, then clay models and the Eco Club. A shy front-bench kid with a lot going on inside." },

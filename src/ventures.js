@@ -52,7 +52,7 @@ window.VENTURES = [
   { name: "The Trainer", industry: "health", type: "client", year: "2025", blurb: "Site for fitness and nutrition coach Anish Palesha.", stack: "Next.js", href: "https://www.apthetrainer.com", links: {instagram: "https://www.instagram.com/thetraineranish", youtube: "https://youtube.com/@thetraineranish01", linkedin: "https://www.linkedin.com/in/anish-palesha-5458291b1"} },
   { name: "Aadhar Foundation", industry: "health", type: "client", year: "2025", blurb: "Health, nutrition and medical research for underserved communities.", stack: "Next.js", href: "" },
   { name: "Easemyhealth", industry: "health", type: "venture", year: "2025", blurb: "Healthcare access brand: identity and product concept.", stack: "Brand", href: "" },
-  { name: "Assistift", industry: "health", type: "",  year: "2025", blurb: "Assistive fitness product, from prototype to pitch deck and demo.", stack: "Hardware · Pitch", href: "" },
+  { name: "AssistFit", industry: "health", type: "venture", year: "2019–21", blurb: "An early fitness startup: prototype, pitch deck and demo.", stack: "Hardware · Pitch", href: "" },
 
   // Finance & Real Estate
   { name: "Kuvera Kapital", industry: "finance", type: "venture", year: "2025", blurb: "Realty and capital advisory.", stack: "Next.js", href: "https://kuvera-pied.vercel.app" },
@@ -70,9 +70,9 @@ window.VENTURES = [
   { name: "Saamrajya.tech", industry: "education", type: "client", year: "2025", blurb: "Strategic political consulting in India.", stack: "Next.js", href: "https://saamrajhya-tech.vercel.app" },
 
   // Design, Interiors & Fashion
-  { name: "Kathnicc", industry: "design", type: "client", year: "2025", blurb: "Luxury interior design studio.", stack: "Next.js", href: "https://kathnicc-website.vercel.app", links: {instagram: "https://www.instagram.com/kathnicc_/"} },
-  { name: "Stone Haus Studio", industry: "design", type: "client", year: "2026", blurb: "Design studio with an A-Z index of its work.", stack: "HTML", href: "https://stonehaus.in", repo: "https://github.com/KraftX-Dev2025/stonehausstudio" },
-  { name: "Violate", industry: "design", type: "client", year: "2026", blurb: "Fashion label site, plus a live wishlist and AI vendor finder.", stack: "HTML · AI", href: "https://violate-three.vercel.app" },
+  { name: "Kathnicc", industry: "design", type: "client", year: "2024", blurb: "Luxury interior design studio.", stack: "Next.js", href: "https://kathnicc-website.vercel.app", links: {instagram: "https://www.instagram.com/kathnicc_/"} },
+  { name: "Stone Haus Studio", industry: "design", type: "client", year: "May–Jul 2026", blurb: "Design studio with an A-Z index of its work.", stack: "HTML", href: "https://stonehaus.in", repo: "https://github.com/KraftX-Dev2025/stonehausstudio" },
+  { name: "Violate", industry: "design", type: "client", year: "2022", blurb: "Fashion label site, plus a live wishlist and AI vendor finder.", stack: "HTML · AI", href: "https://violate-three.vercel.app" },
   { name: "Alphabetical Studio", industry: "design", type: "client", year: "2026", blurb: "Portfolio site for an art-direction studio.", stack: "Web", href: "" },
   { name: "Blanco", industry: "design", type: "client", year: "2026", blurb: "Bespoke campaign for a luxury brand.", stack: "Campaign", href: "" },
   { name: "Carbon Chrome", industry: "design", type: "client", year: "2026", blurb: "Viral content strategy for an automotive detailing brand.", stack: "Strategy", href: "" },
@@ -89,7 +89,7 @@ window.VENTURES = [
   { name: "Nutrivita", industry: "commerce", type: "client", year: "2025", blurb: "Company overview film.", stack: "Video", href: "" },
 
   // Studio & Tools
-  { name: "KraftX", industry: "studio", type: "venture", year: "2023–", blurb: "Growth and venture studio for rebels who are also achievers. Engineering, ops, finance and legal under one roof.", stack: "Studio", href: "https://www.kraftxworks.com" },
+  { name: "KraftX", industry: "studio", type: "venture", year: "2023–", blurb: "Growth and venture studio for rebels who are also achievers. Engineering, ops, finance and legal under one roof. Freelance first, official since Oct 2023.", stack: "Studio", href: "https://www.kraftxworks.com" },
   { name: "VaultFill", industry: "studio", type: "experiment", year: "2026", blurb: "Chrome password manager. AES-256-GCM vault, PBKDF2 with 600k iterations, nothing leaves your device.", stack: "Chrome MV3", href: "" },
   { name: "WLED Gestures", industry: "studio", type: "experiment", year: "2026", blurb: "Control your lights with hand gestures, right in the browser.", stack: "MediaPipe · WLED", href: "https://wled-gestures.vercel.app" },
   { name: "OpenClaw playbooks", industry: "studio", type: "experiment", year: "2026", blurb: "Install, security, cron and UGC guides for running OpenClaw agents.", stack: "Guides", href: "" },

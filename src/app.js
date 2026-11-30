@@ -15,11 +15,10 @@ if (window.VENTURES) {
     [V.length, "Products since 2023", "projects.html"],
     [inds.size, "Industries", "projects.html"],
     [V.filter((v) => v.type === "venture").length, "Own ventures", "projects.html"],
-    [V.filter((v) => v.type === "client").length, "Client builds", "projects.html"],
-    [250, "People held 19 min on stage", ""]
+    [V.filter((v) => v.type === "client").length, "Client builds", "projects.html"]
   ];
   const bar = (n) => { const w = Math.max(1, Math.round(Math.min(1, n / 54) * 14)); return `<i aria-hidden="true">${"█".repeat(w)}${"░".repeat(14 - w)}</i>`; };
-  $("#proof").innerHTML = stats.map(([n, l, h]) => h ? `<a href="${h}"><b>${n}</b>${bar(n)}<span>${l}</span></a>` : `<div><b>${n}</b>${bar(n === 250 ? 19 : n)}<span>${l}</span></div>`).join("");
+  $("#proof").innerHTML = stats.map(([n, l, h]) => h ? `<a href="${h}"><b>${n}</b>${bar(n)}<span>${l}</span></a>` : `<div><b>${n}</b>${bar(n)}<span>${l}</span></div>`).join("");
 }
 
 if (S.showreel) {
@@ -181,7 +180,7 @@ if (S.showreel) {
       <g transform="rotate(-20 620 420)"><ellipse cx="620" cy="404" rx="16" ry="20" fill="#3aa37a"/><rect x="617" y="422" width="6" height="18" fill="#eeeae2"/></g>`,
     standup: `<polygon points="470,0 530,0 640,440 360,440" fill="url(#spot)"/><path d="M590 440 v-120 m-14 120 h28" stroke="#8d91a4" stroke-width="3"/>
       <g class="sway">${Array.from({ length: 16 }, (_, i) => `<circle cx="${30 + i * 50}" cy="${505 + (i % 2) * 8}" r="16" fill="#151826"/><rect x="${12 + i * 50}" y="${518 + (i % 2) * 8}" width="36" height="30" rx="12" fill="#151826"/>`).join("")}</g>
-      <text x="640" y="250" font-family="JetBrains Mono" font-size="11" fill="#8d91a4">250 PEOPLE · 19 MIN</text>`,
+      <text x="640" y="250" font-family="JetBrains Mono" font-size="11" fill="#8d91a4">STAND-UP · 2026</text>`,
     twin: `<path d="M500 240 C 400 120, 260 160, 150 290" stroke="#9b8cff" stroke-width="2" stroke-dasharray="4 8" fill="none" class="glow"/>
       <g class="bob"><rect x="140" y="220" width="20" height="20" fill="#9b8cff" transform="rotate(45 150 230)"/></g>`
   };
