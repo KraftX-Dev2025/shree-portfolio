@@ -69,6 +69,7 @@ if (S.showreel) {
   const select = (id) => {
     sel = id; const n = byId[id];
     $("#g-title").textContent = n.label; $("#g-note").textContent = n.note || ""; $("#g-crumbs").textContent = path(id);
+    { const gp = $("#g-photo"); if (gp) { if (n.photo) { gp.src = n.photo; gp.alt = "Shree: " + n.label; gp.hidden = false; } else { gp.hidden = true; gp.removeAttribute("src"); } } }
     const k = (kids[id] || []).length; $("#g-count").textContent = k ? (open.has(id) ? `${k} branches open` : `${k} branches inside. Click to open.`) : "A leaf. Click its parent to fold.";
   };
 
@@ -289,6 +290,7 @@ if (S.showreel) {
     setArm($("#bL"), bl); setArm($("#bR"), br);
     $("#twin-cta").classList.toggle("show", c.act === "twin");
     document.querySelectorAll("#glog li").forEach((li, k) => li.classList.toggle("on", k === i));
+    { const pol = $("#polaroid"); if (pol) { if (c.photo) { const im = pol.querySelector("img"); if (im.getAttribute("src") !== c.photo) im.src = c.photo; im.alt = "Shree: " + c.title; pol.querySelector("figcaption").textContent = c.caption || ""; pol.classList.add("on"); } else pol.classList.remove("on"); } }
   };
   const onScroll = () => {
     const r = scroller.getBoundingClientRect(), span = scroller.offsetHeight - innerHeight;

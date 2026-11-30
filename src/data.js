@@ -40,6 +40,16 @@ window.PERSONA = {
   url: "shree-hypercurator-and-serial-chiller.vercel.app"
 };
 
+/* ---------- Off duty: outfit photos under the memory map ---------- */
+window.FITS = [
+  ["photos/fit-bandhgala-steps.webp", "Black bandhgala"],
+  ["photos/fit-blue-bandhgala.webp", "Blue bandhgala"],
+  ["photos/fit-black-suit.webp", "Black suit"],
+  ["photos/fit-grey-knit.webp", "Grey knit"],
+  ["photos/fit-green-kurta.webp", "Green kurta"],
+  ["photos/fit-salmon-blazer.webp", "Salmon blazer"]
+];
+
 /* ---------- Memory graph ----------
    Each node: id, label, note (shown in side panel), parent.
    Clicking a node reveals its children. */
@@ -64,7 +74,7 @@ window.GRAPH = [
   { id: "gadgets", parent: "tech", label: "Gadget dealer", note: "Ran a phone trading hustle long before any company." },
 
   { id: "body", parent: "shree", label: "Body", note: "Skinny as a kid. Training since 2018." },
-  { id: "gym", parent: "body", label: "Gym since 2018", note: "Personal training, diet, the whole discipline." },
+  { id: "gym", parent: "body", label: "Gym since 2018", note: "Personal training, diet, the whole discipline.", photo: "photos/story-gym.webp" },
   { id: "hard75", parent: "body", label: "75 Hard", note: "Completed all 75 days." },
   { id: "cricket", parent: "body", label: "Cricket", note: "Aggressive, competitive, tournament player." },
   { id: "pickle", parent: "body", label: "Pickleball", note: "Won a pickleball tournament in 2025." },
@@ -102,7 +112,7 @@ window.GRAPH = [
   { id: "north", parent: "world", label: "Rajasthan & Manali", note: "Jaipur, Pushkar, Ranthambore, the mountains." },
   { id: "abroad", parent: "world", label: "Dubai & Singapore", note: "First trips abroad." },
 
-  { id: "taste", parent: "shree", label: "Taste", note: "Fashion, cars, music, interiors, food." },
+  { id: "taste", parent: "shree", label: "Taste", note: "Fashion, cars, music, interiors, food.", photo: "photos/fit-bandhgala-steps.webp" },
   { id: "cars", parent: "taste", label: "Petrolhead", note: "Drifting the Vento, off-road carnivals, Ferrari events." },
   { id: "sneakers", parent: "taste", label: "Sneakers", note: "Sneaker fests and the Underground meetups." },
   { id: "interior", parent: "taste", label: "Interiors", note: "Sofas, laminates, a whole home-decor stint in 2021." },
@@ -116,11 +126,11 @@ window.CHAPTERS = [
   { years: "2009–2013", age: 0.6, act: "gaming", title: "The screen years", diary: "CS 1.6, gadgets, Google for every question. Shy offline, fluent online.", boy: { face: "curious", line: "One more round." } },
   { years: "2014–2016", age: 0.7, act: "campus", title: "College", diary: "Tech events, and the first trips out: Dubai, Manali.", boy: { face: "happy", line: "Passport stamps. Noted." } },
   { years: "2017–2019", age: 0.82, act: "robocon", title: "Robocon: a robot that walks", diary: "Robocon 2019 banned wheels, so our 30-person team built a four-legged robot that walks like a horse and climbs a mountain. 29 parts runs across Pune, welding till 3 AM, and we made the nationals in Delhi.", boy: { face: "proud", line: "We built that." } },
-  { years: "2020", age: 0.9, act: "gym", title: "Lockdown", diary: "Personal training, a diet, and patience. The habit stuck.", boy: { face: "shock", line: "He used to be the skinny one." } },
+  { years: "2020", age: 0.9, act: "gym", photo: "photos/story-gym.webp", caption: "gym · 2025", title: "Lockdown", diary: "Personal training, a diet, and patience. The habit stuck.", boy: { face: "shock", line: "He used to be the skinny one." } },
   { years: "2021–2022", age: 0.95, act: "corporate", title: "Cars and corporate", diary: "Graduated into a job in automobiles. Sneaker fests and cricket leagues on weekends. Learned how a big company runs.", boy: { face: "bored", line: "Nine to six, every day." } },
   { years: "2023", age: 1, act: "leap", title: "The resignation", diary: "Resigned in 2023 and started KraftX with Prateek. Client one was a medical store in Pune.", boy: { face: "nervous", line: "He actually quit." } },
   { years: "2024", age: 1, act: "juggle", title: "1,000 problems", diary: "Listed 1,000 problems across industries and started building against them: Fish Tank, Hypercurated events. Finished 75 Hard.", boy: { face: "dizzy", line: "I've lost count of the companies." } },
-  { years: "2025", age: 1, act: "content", title: "On camera", diary: "Built Ashwathhama, a personal AI system on Claude. Won a pickleball tournament. First rap, first podcast, and the posts took off.", boy: { face: "cheer", line: "He's recording again." } },
+  { years: "2025", age: 1, act: "content", photo: "photos/story-podcast.webp", caption: "first podcast · Dec 2025", title: "On camera", diary: "Built Ashwathhama, a personal AI system on Claude. Won a pickleball tournament. First rap, first podcast, and the posts took off.", boy: { face: "cheer", line: "He's recording again." } },
   { years: "2026", age: 1, act: "standup", title: "Stand-up", diary: "One set. 250 people. 19 minutes.", boy: { face: "laugh", line: "Fine. He's funny." } },
   { years: "Now", age: 1, act: "twin", title: "The twin", diary: "The kid on the crate saw every scene. He runs on my stories now. Ask him what you'd ask me.", boy: { face: "wink", line: "Questions go below." } }
 ];
