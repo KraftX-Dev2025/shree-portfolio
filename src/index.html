@@ -189,13 +189,7 @@ footer .wrap { padding-block: 32px; display: flex; justify-content: space-betwee
 .polaroid figcaption { position: absolute; left: 10px; bottom: 7px; font: 11px var(--mono); color: #14120e; }
 .g-photo { width: 100%; max-width: 260px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 10px; margin-top: 14px; border: 1px solid var(--line); filter: grayscale(1); transition: filter .5s; }
 .g-photo:hover { filter: none; }
-.offduty { margin-top: 48px; display: grid; gap: 14px; }
-.strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; }
-.strip figure { margin: 0; display: grid; gap: 6px; }
-.strip .duo { aspect-ratio: 3 / 4; border-radius: 10px; border: 1px solid var(--line); }
-.strip figcaption { font: 11px var(--mono); color: var(--mute); letter-spacing: .04em; }
-@media (max-width: 860px) { .strip { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 42%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; } .strip figure { scroll-snap-align: start; } .polaroid { width: 96px; padding: 5px 5px 20px; } .polaroid figcaption { font-size: 9px; left: 6px; bottom: 5px; } }
-</style>
+@media (max-width: 860px) { </style>
 <link rel="stylesheet" href="blend.css">
 
 <nav class="nav" aria-label="Main">
@@ -289,7 +283,6 @@ footer .wrap { padding-block: 32px; display: flex; justify-content: space-betwee
         <img class="g-photo" id="g-photo" alt="" loading="lazy" decoding="async" hidden>
       </aside>
     </div>
-    <div class="offduty"><span class="eyebrow">Off duty · fits</span><div class="strip" id="fits"></div></div>
   </div>
 </section>
 
@@ -361,11 +354,6 @@ mood ....... dry</pre></div>
 (() => { const b = document.querySelector(".en-toggle"); if (!b) return; const lis = [...document.querySelectorAll(".pati li[data-en]")];
   lis.forEach((li) => { li.dataset.mr = li.textContent; li.title = li.dataset.en; });
   b.addEventListener("click", () => { const en = b.getAttribute("aria-pressed") !== "true"; b.setAttribute("aria-pressed", String(en)); b.textContent = en ? "मराठी ↔" : "English ↔"; lis.forEach((li) => { li.textContent = en ? li.dataset.en : li.dataset.mr; }); }); })();
-</script>
-<script>
-/* Off-duty strip */
-(() => { const el = document.getElementById("fits"); if (!el || !window.FITS) return;
-  el.innerHTML = window.FITS.map(([src, cap]) => `<figure><div class="duo" tabindex="0"><img src="${src}" alt="Shree, ${cap.toLowerCase()}" loading="lazy" decoding="async"></div><figcaption>${cap}</figcaption></figure>`).join(""); })();
 </script>
 <script src="blend.js"></script>
 <script src="buddy.js"></script>

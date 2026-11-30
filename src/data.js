@@ -40,16 +40,6 @@ window.PERSONA = {
   url: "shree-hypercurator-and-serial-chiller.vercel.app"
 };
 
-/* ---------- Off duty: outfit photos under the memory map ---------- */
-window.FITS = [
-  ["photos/fit-bandhgala-steps.webp", "Black bandhgala"],
-  ["photos/fit-blue-bandhgala.webp", "Blue bandhgala"],
-  ["photos/fit-black-suit.webp", "Black suit"],
-  ["photos/fit-grey-knit.webp", "Grey knit"],
-  ["photos/fit-green-kurta.webp", "Green kurta"],
-  ["photos/fit-salmon-blazer.webp", "Salmon blazer"]
-];
-
 /* ---------- Memory graph ----------
    Each node: id, label, note (shown in side panel), parent.
    Clicking a node reveals its children. */
@@ -112,7 +102,7 @@ window.GRAPH = [
   { id: "north", parent: "world", label: "Rajasthan & Manali", note: "Jaipur, Pushkar, Ranthambore, the mountains." },
   { id: "abroad", parent: "world", label: "Dubai & Singapore", note: "First trips abroad." },
 
-  { id: "taste", parent: "shree", label: "Taste", note: "Fashion, cars, music, interiors, food.", photo: "photos/fit-bandhgala-steps.webp" },
+  { id: "taste", parent: "shree", label: "Taste", note: "Fashion, cars, music, interiors, food." },
   { id: "cars", parent: "taste", label: "Petrolhead", note: "Drifting the Vento, off-road carnivals, Ferrari events." },
   { id: "sneakers", parent: "taste", label: "Sneakers", note: "Sneaker fests and the Underground meetups." },
   { id: "interior", parent: "taste", label: "Interiors", note: "Sofas, laminates, a whole home-decor stint in 2021." },
