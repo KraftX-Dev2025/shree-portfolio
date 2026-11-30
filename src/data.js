@@ -9,6 +9,7 @@ window.SITE = {
   showreel: "", // drop a URL like "showreel.mp4" here when it's ready
   ticker: ["Origami", "Robocon", "75 Hard", "KraftX", "Hypercurated", "Ashwathhama", "Stand-up", "Pickleball champ", "First rap", "Digital twin"],
   socials: [
+    { label: "Hypercurated", href: "https://www.hypercurated.space" },
     { label: "Say hi on LinkedIn →", href: "https://www.linkedin.com/in/shreeyash-gandhi-68b822193" }, // empty hrefs are hidden
     { label: "Instagram", href: "" }
   ]
@@ -127,7 +128,7 @@ window.CHAPTERS = [
 /* ---------- Projects ---------- */
 window.PROJECTS = [
   { name: "KraftX", year: "2023–", kind: "Company", blurb: "Growth and venture studio for rebels who are also achievers. Engineering, ops, finance and legal under one roof.", tags: ["Founder", "Studio"], href: "https://www.kraftxworks.com" },
-  { name: "Hypercurated", year: "2024–", kind: "Platform", blurb: "Feed, community and event hosting in one place, built on the idea that your data belongs to you.", tags: ["Consumer", "Community"], href: "" },
+  { name: "Hypercurated", year: "2024–", kind: "Platform", blurb: "Feed, community and event hosting in one place, built on the idea that your data belongs to you.", tags: ["Consumer", "Community"], href: "https://www.hypercurated.space" },
   { name: "Ashwathhama", year: "2025", kind: "AI", blurb: "A personal AI system built on Claude. The twin on this site grew out of it.", tags: ["Claude", "Twin"], href: "https://ashwathhama.vercel.app" },
   { name: "Home agent", year: "2026", kind: "AI", blurb: "An agent on WhatsApp with a heartbeat and a sense layer. It runs the lights, speakers and alarms without a browser.", tags: ["Agents", "Automation"], href: "" },
   { name: "Great Urtuu", year: "2019", kind: "Robocon", blurb: "Wheels banned. Our team built a four-legged robot that walks like a horse and climbs a mountain, and took it to the nationals in Delhi.", tags: ["Hardware", "Team"], href: "" },

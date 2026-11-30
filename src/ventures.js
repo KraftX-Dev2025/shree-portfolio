@@ -39,7 +39,7 @@ window.VENTURES = [
   { name: "18Fanz", industry: "media", type: "client", year: "2026", blurb: "Fan-economy platform. KraftX wrote the MVP and the product plan.", stack: "Product · MVP", href: "" },
 
   // Consumer & Community
-  { name: "Hypercurated", industry: "community", type: "venture", year: "2024–", blurb: "Feed, community and event hosting in one place, built on the idea that your data belongs to you.", stack: "Web · Mobile", href: "" },
+  { name: "Hypercurated", industry: "community", type: "venture", year: "2024–", blurb: "Feed, community and event hosting in one place, built on the idea that your data belongs to you.", stack: "Web · Mobile", href: "https://www.hypercurated.space" },
   { name: "Aadhyatmik Niwas", industry: "community", type: "venture", year: "2025", blurb: "Site for a spiritual retreat: stays and daily practice.", stack: "React · Vite", href: "https://spiritual-website-lime.vercel.app" },
   { name: "Anonymous Chat", industry: "community", type: "experiment", year: "2025", blurb: "Real-time anonymous group chat and reviews, designed for privacy.", stack: "Next.js", href: "https://anonymous-chat-app-three.vercel.app" },
   { name: "JanOS", industry: "community", type: "venture", year: "2026", blurb: "Civic app for citizens: report, track and act on what's around you.", stack: "React Native · Firebase", href: "" },
