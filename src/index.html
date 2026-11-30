@@ -1,6 +1,23 @@
 <title>Shree · Founder, KraftX and Hypercurated</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Shree, founder of KraftX and Hypercurated. 54 products across 10 industries since 2023, a Robocon national finalist, and a stand-up comic.">
+<link rel="canonical" href="https://shree-hypercurator-and-serial-chiller.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Shree">
+<meta property="og:title" content="Shree · Founder, KraftX and Hypercurated">
+<meta property="og:description" content="Shree, founder of KraftX and Hypercurated. 54 products across 10 industries since 2023, a Robocon national finalist, and a stand-up comic.">
+<meta property="og:url" content="https://shree-hypercurator-and-serial-chiller.vercel.app/">
+<meta property="og:image" content="https://shree-hypercurator-and-serial-chiller.vercel.app/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Shree. Founder, KraftX and Hypercurated. I build AI products and the brands around them.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shree · Founder, KraftX and Hypercurated">
+<meta name="twitter:description" content="Shree, founder of KraftX and Hypercurated. 54 products across 10 industries since 2023, a Robocon national finalist, and a stand-up comic.">
+<meta name="twitter:image" content="https://shree-hypercurator-and-serial-chiller.vercel.app/og.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Devanagari:wght@600;700&display=swap">
 <link rel="stylesheet" href="site.css">
@@ -152,6 +169,15 @@ footer .wrap { padding-block: 32px; display: flex; justify-content: space-betwee
 .proof-row a:hover b { color: var(--diamond); }
 .twin-note { margin: 0; padding: 10px 16px; font: 12px/1.5 var(--mono); color: var(--spark); border-bottom: 1px solid var(--line); }
 .twin-note a { color: inherit; }
+.intro-wrap { display: flex; gap: 18px; align-items: center; max-width: 560px; }
+.me { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; flex: none; filter: grayscale(1) contrast(1.05); opacity: .9; border: 1px solid var(--line); transition: filter .5s, opacity .5s; }
+.me:hover, .me:focus { filter: none; opacity: 1; }
+@media (max-width: 600px) { .me { width: 72px; height: 72px; } .intro-wrap { gap: 14px; } }
+.say-hi { margin: 18px 0 0; font: 13px var(--mono); color: var(--mute); }
+.say-hi a { color: var(--diamond); text-decoration: none; }
+.say-hi a:hover { text-decoration: underline; }
+.en-toggle { margin-top: 10px; background: none; border: 1px solid var(--line); color: var(--mute); font: 11px var(--mono); padding: 4px 10px; border-radius: 3px; cursor: pointer; }
+.en-toggle:hover, .en-toggle[aria-pressed="true"] { color: var(--paper); border-color: var(--mute); }
 </style>
 <link rel="stylesheet" href="blend.css">
 
@@ -176,7 +202,7 @@ footer .wrap { padding-block: 32px; display: flex; justify-content: space-betwee
     <h1>Shree<span>.</span></h1>
     <div class="row">
       <div class="tag-wrap"><span class="eyebrow" id="hero-eyebrow">Founder · KraftX · Hypercurated</span><p class="tag" id="tagline"></p></div>
-      <p class="intro" id="intro"></p>
+      <div class="intro-wrap"><img class="me" src="shree.jpg" width="120" height="120" alt="Shree" loading="eager" decoding="async"><p class="intro" id="intro"></p></div>
     </div>
     <a class="scroll-cue" href="#journey">The story ↓</a>
   </div>
@@ -253,6 +279,7 @@ footer .wrap { padding-block: 32px; display: flex; justify-content: space-betwee
       <span class="eyebrow">Digital twin</span>
       <h2>Ask the <span>twin</span>.</h2>
       <p class="lede">He knows the stories, the companies and the stand-up material. Ask what you'd ask me.</p>
+      <p class="say-hi">Rather talk to the real one? <a href="https://www.linkedin.com/in/shreeyash-gandhi-68b822193" target="_blank" rel="noopener">Say hi on LinkedIn →</a></p>
       <div class="core"><canvas id="sphere" aria-hidden="true"></canvas><pre class="core-meta">ashwathhama.core
 model ...... claude · guarded
 memory ..... <span id="nodeCount">--</span> nodes
@@ -260,7 +287,7 @@ mood ....... dry</pre></div>
     </div>
     <div class="chat term" data-title="twin@shree">
       <header><div class="av">S</div><div><strong>Shree's twin</strong><small id="twin-status">online</small></div></header>
-      <p class="twin-note" id="twin-note" hidden>Dupari 1 te 4 twin jhopla aahe. Urgent asel tar <a href="whiteboard.html">Thoughts</a> var lihun theva.</p>
+      <p class="twin-note" id="twin-note" hidden title="From 1 to 4 in the afternoon the twin is asleep. If it's urgent, leave a note on the Thoughts board.">Dupari 1 te 4 twin jhopla aahe. Urgent asel tar <a href="whiteboard.html">Thoughts</a> var lihun theva.</p>
       <div class="log" id="log" aria-live="polite"></div>
       <div>
         <div class="chips" id="chips"></div>
@@ -292,12 +319,13 @@ mood ....... dry</pre></div>
     <figure class="pati term" data-title="/etc/motd">
       <figcaption>कृपया नोंद घ्यावी</figcaption>
       <ol>
-        <li>Fakt "Hi, let's connect" asa message pathvu naye. Kaam asel tar seedha sanga.</li>
-        <li>Pitch deck 10 slides peksha motha asel tar 11 vya slide pasun vachla jail.</li>
-        <li>Dupari 1 te 4 reply milnar nahi.</li>
-        <li>Twin la roast karayla sangitla tar to karel. Takrar chalnar nahi.</li>
+        <li data-en="Don't send just &quot;Hi, let's connect&quot;. If there's work, say it straight.">Fakt "Hi, let's connect" asa message pathvu naye. Kaam asel tar seedha sanga.</li>
+        <li data-en="If the pitch deck is longer than 10 slides, reading starts at slide 11.">Pitch deck 10 slides peksha motha asel tar 11 vya slide pasun vachla jail.</li>
+        <li data-en="No replies between 1 and 4 in the afternoon.">Dupari 1 te 4 reply milnar nahi.</li>
+        <li data-en="Ask the twin to roast you and it will. No complaints accepted.">Twin la roast karayla sangitla tar to karel. Takrar chalnar nahi.</li>
       </ol>
       <p class="sig">हुकुमावरून,<br>Shree</p>
+      <button class="en-toggle" type="button" aria-pressed="false">English ↔</button>
     </figure>
   </div>
 </section>
@@ -308,5 +336,11 @@ mood ....... dry</pre></div>
 <script src="ventures.js"></script>
 <script src="app.js"></script>
 <script src="memory-card.js"></script>
+<script>
+/* Puneri pati: swap the Marathi lines for English and back */
+(() => { const b = document.querySelector(".en-toggle"); if (!b) return; const lis = [...document.querySelectorAll(".pati li[data-en]")];
+  lis.forEach((li) => { li.dataset.mr = li.textContent; li.title = li.dataset.en; });
+  b.addEventListener("click", () => { const en = b.getAttribute("aria-pressed") !== "true"; b.setAttribute("aria-pressed", String(en)); b.textContent = en ? "मराठी ↔" : "English ↔"; lis.forEach((li) => { li.textContent = en ? li.dataset.en : li.dataset.mr; }); }); })();
+</script>
 <script src="blend.js"></script>
 <script src="buddy.js"></script>

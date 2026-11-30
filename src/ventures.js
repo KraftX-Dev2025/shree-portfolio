@@ -22,7 +22,7 @@ window.INDUSTRIES = {
 
 window.VENTURES = [
   // AI & Automation
-  { name: "Ashwathhama", industry: "ai", type: "venture", year: "2025", blurb: "A homegrown LLM and the first-principles plan behind it. The seed of the digital twin on this site.", stack: "LLM · Claude", href: "https://ashwathhama.vercel.app" },
+  { name: "Ashwathhama", industry: "ai", type: "venture", year: "2025", blurb: "A personal AI system built on Claude, and the first-principles plan behind it. The twin on this site grew out of it.", stack: "Claude", href: "https://ashwathhama.vercel.app" },
   { name: "SalesAGI", industry: "ai", type: "venture", year: "2026", blurb: "An autonomous 24x7 sales team: agents that research leads, draft emails and report the pipeline.", stack: "Python · Claude · multi-agent", href: "" },
   { name: "Home agent", industry: "ai", type: "experiment", year: "2026", blurb: "Agent on WhatsApp with a heartbeat and a sense layer: lights, speakers, alarms, no browser.", stack: "Agents", href: "" },
   { name: "Higgsfield MCP", industry: "ai", type: "experiment", year: "2026", blurb: "MCP server that lets Claude generate, track and download Higgsfield videos with no public API.", stack: "TypeScript · MCP · Playwright", href: "" },

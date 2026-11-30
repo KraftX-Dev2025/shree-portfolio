@@ -1,0 +1,53 @@
+<title>Not found · Shree</title>
+<meta name="robots" content="noindex">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="/site.css">
+<style>
+/* Layout: one centred block under the nav: a failed shell command, the headline, three ways out. */
+.nf { min-height: calc(100vh - 120px); display: grid; align-content: center; gap: 22px; padding-block: 64px; }
+.nf h1 { font-size: clamp(40px, 7vw, 96px); font-weight: 500; letter-spacing: -.05em; line-height: .9; }
+.nf h1 span { color: var(--diamond); }
+.nf .lede { margin: 0; }
+.nf .out { margin: 0; font: 13px/1.6 var(--mono); color: #ff7a6b; }
+.nf .ways { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+</style>
+<link rel="stylesheet" href="/blend.css">
+</head>
+<body>
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="/"><i></i>Shree</a>
+    <ul>
+      <li><a href="/#journey">Story</a></li>
+      <li><a href="/#memory">Memory</a></li>
+      <li class="keep"><a href="/projects">Projects</a></li>
+      <li class="keep"><a href="/whiteboard">Thoughts</a></li>
+      <li class="keep twin-link"><a href="/#twin">Talk to my twin</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap nf">
+  <p class="cmd"><span class="p">shree@kraftx:~$</span> cd <span id="nf-path">/this-page</span><span class="caret"></span></p>
+  <p class="out">cd: no such page</p>
+  <h1>404. This page didn't ship<span>.</span></h1>
+  <p class="lede">The other 54 did.</p>
+  <div class="ways">
+    <a class="btn primary" href="/">Home →</a>
+    <a class="btn" href="/projects">All projects</a>
+    <a class="btn" href="/whiteboard">Thoughts</a>
+  </div>
+</main>
+
+<footer class="vim"><div class="wrap"><span class="mode">NORMAL</span><span>404</span><span class="grow"></span><span>© 2026 Shree</span></div></footer>
+
+<script>try { document.getElementById("nf-path").textContent = decodeURIComponent(location.pathname).slice(0, 60) || "/"; } catch (e) {}</script>
+<script src="/data.js"></script>
+<script src="/blend.js"></script>
+<script src="/buddy.js"></script>
+</body>

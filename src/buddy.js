@@ -142,6 +142,9 @@
   const randomSpot = () => {
     if (matchMedia("(max-width: 600px)").matches) return [16 + Math.random() * (W() - 90), H() - 90 - Math.random() * 60];
     const leftBand = Math.random() < .35, bx = leftBand ? 16 + Math.random() * Math.max(10, W() * .14) : W() * .74 + Math.random() * (W() * .26 - 100);
+    // while the hero is on screen, stay in its empty upper sky so the headline and intro stay clear
+    const hero = document.querySelector(".hero");
+    if (hero && hero.getBoundingClientRect().bottom > H() * .5) return [W() * .62 + Math.random() * (W() * .38 - 100), 80 + Math.random() * (H() * .22)];
     return [bx, H() * .45 + Math.random() * (H() * .55 - 110)];
   };
 
@@ -211,7 +214,7 @@
     setTimeout(loop, 2600 + Math.random() * 4200);
   };
   setTimeout(loop, 2500);
-  setTimeout(() => { if (!chatOpen && !hidden) { face("wink"); el.classList.add("wave"); talk("Psst. I'm the twin. Click me."); setTimeout(() => el.classList.remove("wave"), 2200); } }, 1800);
+  setTimeout(() => { if (!chatOpen && !hidden) { face("wink"); el.classList.add("wave"); talk("Psst. Click me."); setTimeout(() => el.classList.remove("wave"), 2200); } }, 8000);
 
   /* step aside while the story scene (where he sits on the crate) is on screen */
   const scene = document.getElementById("scroller");
