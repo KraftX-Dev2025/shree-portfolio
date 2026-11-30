@@ -335,7 +335,7 @@ if (S.showreel) {
 })();
 
 /* ================= PROJECTS ================= */
-$("#proj").innerHTML = window.PROJECTS.map((p) => `<article>
+$("#proj").innerHTML = window.PROJECTS.map((p) => `<article>${p.img ? `<div class="duo pimg"><img src="${p.img}" alt="Shree at ${p.name}" loading="lazy" decoding="async"></div>` : ""}
   <div class="meta"><span>${p.kind}</span><span>${p.year}</span></div>
   <h3>${p.name}</h3><p>${p.blurb}</p>
   ${p.href ? `<a class="go" href="${p.href}" target="_blank" rel="noopener">Visit →</a>` : ""}

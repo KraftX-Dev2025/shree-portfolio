@@ -64,14 +64,14 @@ window.GRAPH = [
   { id: "gadgets", parent: "tech", label: "Gadget dealer", note: "Ran a phone trading hustle long before any company." },
 
   { id: "body", parent: "shree", label: "Body", note: "Skinny as a kid. Training since 2018." },
-  { id: "gym", parent: "body", label: "Gym since 2018", note: "Personal training, diet, the whole discipline.", photo: "photos/story-gym.webp" },
+  { id: "gym", parent: "body", label: "Gym since 2018", note: "Personal training, diet, the whole discipline.", photo: "photos/gym.webp" },
   { id: "hard75", parent: "body", label: "75 Hard", note: "Completed all 75 days." },
   { id: "cricket", parent: "body", label: "Cricket", note: "Aggressive, competitive, tournament player." },
-  { id: "pickle", parent: "body", label: "Pickleball", note: "Won a pickleball tournament in 2025." },
+  { id: "pickle", parent: "body", label: "Pickleball", note: "Won a pickleball tournament in 2025.", photo: "photos/pickleball.webp" },
   { id: "kart", parent: "body", label: "Go-karting", note: "Flipped the leaderboard upside down." },
 
   { id: "founder", parent: "shree", label: "Founder", note: "Each brand started as a problem on a list of 1,000." },
-  { id: "kraftx", parent: "founder", label: "KraftX", note: "Freelance first, official in Oct 2023 with Prateek. Built for rebels who are also achievers." },
+  { id: "kraftx", parent: "founder", label: "KraftX", note: "Freelance first, official in Oct 2023 with Prateek. Built for rebels who are also achievers.", photo: "photos/kraftx.webp" },
   { id: "kxpeak", parent: "kraftx", label: "25 brains", note: "Pitched 25 people. Built the crew from them." },
   { id: "first5", parent: "kraftx", label: "First 5 clients", note: "Client one was a local medical store in Pune." },
   { id: "hc", parent: "founder", label: "Hypercurated", note: "Feed, community and events. Your data stays yours." },
@@ -95,7 +95,7 @@ window.GRAPH = [
   { id: "content", parent: "stage", label: "Content", note: "LinkedIn and reels took off in late 2025." },
   { id: "acting", parent: "stage", label: "Acting class", note: "Comedy and acting have layers." },
 
-  { id: "world", parent: "shree", label: "Travel", note: "Travel is the best dopamine." },
+  { id: "world", parent: "shree", label: "Travel", note: "Travel is the best dopamine.", photo: "photos/travel.webp" },
   { id: "kedar", parent: "world", label: "Kedarkantha", note: "Winter trek out of Dehradun." },
   { id: "thai", parent: "world", label: "Thailand", note: "Bangkok, Phuket and the islands." },
   { id: "south", parent: "world", label: "South India", note: "Coorg, Wayanad, Gokarna, Mysuru, Pondicherry." },
@@ -116,18 +116,18 @@ window.CHAPTERS = [
   { years: "2009–2013", age: 0.6, act: "gaming", title: "The screen years", diary: "CS 1.6, gadgets, Google for every question. Shy offline, fluent online.", boy: { face: "curious", line: "One more round." } },
   { years: "2014–2016", age: 0.7, act: "campus", title: "College", diary: "Tech events, and the first trips out: Dubai, Manali.", boy: { face: "happy", line: "Passport stamps. Noted." } },
   { years: "2017–2019", age: 0.82, act: "robocon", title: "Robocon: a robot that walks", diary: "Robocon 2019 banned wheels, so our 30-person team built a four-legged robot that walks like a horse and climbs a mountain. 29 parts runs across Pune, welding till 3 AM, and we made the nationals in Delhi.", boy: { face: "proud", line: "We built that." } },
-  { years: "2020", age: 0.9, act: "gym", photo: "photos/story-gym.webp", caption: "gym · 2025", title: "Lockdown", diary: "Personal training, a diet, and patience. The habit stuck.", boy: { face: "shock", line: "He used to be the skinny one." } },
+  { years: "2020", age: 0.9, act: "gym", photo: "photos/gym.webp", caption: "training", title: "Lockdown", diary: "Personal training, a diet, and patience. The habit stuck.", boy: { face: "shock", line: "He used to be the skinny one." } },
   { years: "2021–2022", age: 0.95, act: "corporate", title: "Cars and corporate", diary: "Graduated into a job in automobiles. Sneaker fests and cricket leagues on weekends. Learned how a big company runs.", boy: { face: "bored", line: "Nine to six, every day." } },
-  { years: "2023", age: 1, act: "leap", title: "The resignation", diary: "Resigned in 2023. Freelanced first, then made KraftX official with Prateek in October. Client one was a medical store in Pune.", boy: { face: "nervous", line: "He actually quit." } },
+  { years: "2023", age: 1, act: "leap", photo: "photos/kraftx.webp", caption: "KraftX", title: "The resignation", diary: "Resigned in 2023. Freelanced first, then made KraftX official with Prateek in October. Client one was a medical store in Pune.", boy: { face: "nervous", line: "He actually quit." } },
   { years: "2024", age: 1, act: "juggle", title: "1,000 problems", diary: "Listed 1,000 problems across industries and started building against them: Fish Tank, Hypercurated events. Finished 75 Hard.", boy: { face: "dizzy", line: "I've lost count of the companies." } },
-  { years: "2025", age: 1, act: "content", photo: "photos/story-podcast.webp", caption: "first podcast · Dec 2025", title: "On camera", diary: "Built Ashwathhama, a personal AI system on Claude. Won a pickleball tournament. First rap, first podcast, and the posts took off.", boy: { face: "cheer", line: "He's recording again." } },
+  { years: "2025", age: 1, act: "content", title: "On camera", diary: "Built Ashwathhama, a personal AI system on Claude. Won a pickleball tournament. First rap, first podcast, and the posts took off.", boy: { face: "cheer", line: "He's recording again." } },
   { years: "2026", age: 1, act: "standup", title: "Stand-up", diary: "First stand-up sets. Comedy needs context on every topic and one step ahead of the room.", boy: { face: "laugh", line: "Fine. He's funny." } },
   { years: "Now", age: 1, act: "twin", title: "The twin", diary: "The kid on the crate saw every scene. He runs on my stories now. Ask him what you'd ask me.", boy: { face: "wink", line: "Questions go below." } }
 ];
 
 /* ---------- Projects ---------- */
 window.PROJECTS = [
-  { name: "KraftX", year: "2023–", kind: "Company", blurb: "Growth and venture studio for rebels who are also achievers. Engineering, ops, finance and legal under one roof. Freelance first, official since Oct 2023.", tags: ["Founder", "Studio"], href: "https://www.kraftxworks.com" },
+  { name: "KraftX", year: "2023–", kind: "Company", blurb: "Growth and venture studio for rebels who are also achievers. Engineering, ops, finance and legal under one roof. Freelance first, official since Oct 2023.", tags: ["Founder", "Studio"], href: "https://www.kraftxworks.com", img: "photos/kraftx.webp" },
   { name: "Hypercurated", year: "2024–", kind: "Platform", blurb: "Feed, community and event hosting in one place, built on the idea that your data belongs to you.", tags: ["Consumer", "Community"], href: "https://www.hypercurated.space" },
   { name: "Ashwathhama", year: "2025", kind: "AI", blurb: "A personal AI system built on Claude. The twin on this site grew out of it.", tags: ["Claude", "Twin"], href: "https://ashwathhama.vercel.app" },
   { name: "Home agent", year: "2026", kind: "AI", blurb: "An agent on WhatsApp with a heartbeat and a sense layer. It runs the lights, speakers and alarms without a browser.", tags: ["Agents", "Automation"], href: "" },
