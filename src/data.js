@@ -7,7 +7,7 @@ window.SITE = {
   headline: "I build AI products and the brands around them.",
   intro: "Mechanical engineer from MIT Pune. Took a walking robot to the Robocon nationals, left a corporate job in 2023, and have shipped 54 products since.",
   showreel: "", // drop a URL like "showreel.mp4" here when it's ready
-  ticker: ["Origami", "Robocon", "75 Hard", "KraftX", "Hypercurated", "Ashwathhama LLM", "Stand-up", "Pickleball champ", "First rap", "Digital twin"],
+  ticker: ["Origami", "Robocon", "75 Hard", "KraftX", "Hypercurated", "Ashwathhama", "Stand-up", "Pickleball champ", "First rap", "Digital twin"],
   socials: [
     { label: "Say hi on LinkedIn →", href: "https://www.linkedin.com/in/shreeyash-gandhi-68b822193" }, // empty hrefs are hidden
     { label: "Instagram", href: "" }
@@ -81,7 +81,7 @@ window.GRAPH = [
   { id: "fishtank", parent: "founder", label: "Fish Tank", note: "Business as entertainment. A launch format for founders." },
 
   { id: "ai", parent: "shree", label: "AI", note: "Absolute personalisation is the layer to automate." },
-  { id: "ashwa", parent: "ai", label: "Ashwathhama", note: "Built my own LLM in 2025." },
+  { id: "ashwa", parent: "ai", label: "Ashwathhama", note: "A personal AI system built on Claude, 2025. The twin grew out of it." },
   { id: "molt", parent: "ai", label: "Home automation", note: "Agents on WhatsApp, a heartbeat, a sense layer of bulbs and speakers." },
   { id: "twin", parent: "ai", label: "Digital twin", note: "Created a more dangerous version of myself. You can talk to it on this site." },
   { id: "twins", parent: "twin", label: "Connect all twins", note: "What is possible right now is connecting all the digital twins." },
@@ -119,7 +119,7 @@ window.CHAPTERS = [
   { years: "2021–2022", age: 0.95, act: "corporate", title: "Cars and corporate", diary: "Graduated into a job in automobiles. Sneaker fests and cricket leagues on weekends. Learned how a big company runs.", boy: { face: "bored", line: "Nine to six, every day." } },
   { years: "2023", age: 1, act: "leap", title: "The resignation", diary: "Resigned in 2023 and started KraftX with Prateek. Client one was a medical store in Pune.", boy: { face: "nervous", line: "He actually quit." } },
   { years: "2024", age: 1, act: "juggle", title: "1,000 problems", diary: "Listed 1,000 problems across industries and started building against them: Fish Tank, Hypercurated events. Finished 75 Hard.", boy: { face: "dizzy", line: "I've lost count of the companies." } },
-  { years: "2025", age: 1, act: "content", title: "On camera", diary: "Built Ashwathhama, an LLM. Won a pickleball tournament. First rap, first podcast, and the posts took off.", boy: { face: "cheer", line: "He's recording again." } },
+  { years: "2025", age: 1, act: "content", title: "On camera", diary: "Built Ashwathhama, a personal AI system on Claude. Won a pickleball tournament. First rap, first podcast, and the posts took off.", boy: { face: "cheer", line: "He's recording again." } },
   { years: "2026", age: 1, act: "standup", title: "Stand-up", diary: "One set. 250 people. 19 minutes.", boy: { face: "laugh", line: "Fine. He's funny." } },
   { years: "Now", age: 1, act: "twin", title: "The twin", diary: "The kid on the crate saw every scene. He runs on my stories now. Ask him what you'd ask me.", boy: { face: "wink", line: "Questions go below." } }
 ];
@@ -181,7 +181,7 @@ window.TWIN = {
     { k: ["hypercurated", "hc", "platform", "events"], a: "Hypercurated is feed, community and event hosting in one place. Your data stays yours, not the algorithm's." },
     { k: ["robot", "robocon", "lab", "mit"], a: "Robocon 2019, theme Great Urtuu. Wheels were banned, so our 30-member, five-branch team at MIT Pune built a four-legged robot that walks like a horse and climbs a mountain, plus a manual robot. I was in second-year Mechanical and made 29 parts runs across Pune that season: Bohri Ali, gear shops, welders. Lab till 3 AM, and we made the nationals in Delhi. It's where I learned how teams actually work." },
     { k: ["standup", "stand-up", "comedy", "joke", "funny"], a: "250 people, 19 minutes, one set. Good comedy needs context on every topic and a step ahead of the room. Tell me your job if you want a roast." },
-    { k: ["ai", "llm", "twin", "agent", "ashwathhama"], a: "Shree built an LLM called Ashwathhama in 2025, then a home agent that runs on WhatsApp. Next: connecting everyone's digital twins." },
+    { k: ["ai", "llm", "twin", "agent", "ashwathhama"], a: "In 2025 Shree built Ashwathhama, a personal AI system on Claude, then a home agent that runs on WhatsApp. Next: connecting everyone's digital twins." },
     { k: ["gym", "fitness", "75", "workout"], a: "Training since 2018. Finished 75 Hard. Ask about the diet, not the motivation." },
     { k: ["origami", "child", "kid", "school"], a: "Origami and paper barter in school, then clay models and the Eco Club. A shy front-bench kid with a lot going on inside." },
     { k: ["fear", "introvert", "shy", "scared"], a: "I was an extreme introvert for most of my life. The voice came at 27. Confront your identity and wear it." },
