@@ -10,9 +10,9 @@
 
   const LINES = [
     "Psst.", "Click me. Or don't.", "Ask me about the walking robot.", "I've read the diary. All of it.",
-    "54 products. I counted.", "Bored. Ask me something.", "Roast? One click.", "Chal, baat karte hain.",
+    "57 products. I counted.", "Bored. Ask me something.", "Roast? One click.", "Chal, baat karte hain.",
     "I'm the twin. The better-rested one.", "Still scrolling?", "Kaam ki baat karein?", "I know where the 3 AM welding stories are.",
-    "Hiring? Investing? Click.", "Click me. I'm the interesting one.", "He's shipped 54 things. I counted.",
+    "Hiring? Investing? Click.", "Click me. I'm the interesting one.", "He's shipped 57 things. I counted.",
     "This page has more projects than he has sleep.", "Dupari 1 te 4 me pan zopto."
   ];
   const DODGE = ["Nope.", "Too slow.", "Personal space.", "Arre, aaram se."];
