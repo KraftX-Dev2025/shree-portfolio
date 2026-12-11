@@ -18,10 +18,11 @@ if (window.VENTURES) {
     [V.filter((v) => v.type === "client").length, "Client builds", "projects.html"],
     [250, "People held 19 min on stage", ""]
   ];
-  const bar = (n) => { const w = Math.max(1, Math.round(Math.min(1, n / 54) * 14)); return `<i aria-hidden="true">${"█".repeat(w)}${"░".repeat(14 - w)}</i>`; };
+  const bar = (n) => { const w = Math.max(1, Math.round(Math.min(1, n / V.length) * 14)); return `<i aria-hidden="true">${"█".repeat(w)}${"░".repeat(14 - w)}</i>`; };
   $("#proof").innerHTML = stats.map(([n, l, h]) => h ? `<a href="${h}"><b>${n}</b>${bar(n)}<span>${l}</span></a>` : `<div><b>${n}</b>${bar(n === 250 ? 19 : n)}<span>${l}</span></div>`).join("");
 }
 
+let reelOn = true, setReel = () => {}; // the 3D hero (below) pauses the 2D reel while it runs
 if (S.showreel) {
   const v = document.createElement("video");
   Object.assign(v, { src: S.showreel, autoplay: true, muted: true, loop: true, playsInline: true });
@@ -47,9 +48,36 @@ if (S.showreel) {
       x.save(); x.translate(p.x, p.y); x.rotate(Math.PI / 4 + Math.sin(p.r) * .3);
       x.fillStyle = `rgba(155,140,255,${.08 + p.z * .3})`; const s = 1.5 + p.z * 3; x.fillRect(-s / 2, -s / 2, s, s); x.restore();
     }
-    if (!reduce) requestAnimationFrame(frame);
+    if (!reduce && reelOn) requestAnimationFrame(frame);
   };
   requestAnimationFrame(frame);
+  setReel = (on) => { if (on && !reelOn && !reduce) { reelOn = true; requestAnimationFrame(frame); } else if (!on) reelOn = false; };
+}
+
+/* ================= 3D HERO (optional, lazy) =================
+   SITE.hero3d turns it on. Loads hero3d.js (and three.js from a pinned CDN) only after the page has
+   painted and only on a desktop-size screen with motion allowed, enough device headroom and WebGL.
+   Everywhere else, or on any failure, the 2D reel above stays as the hero. */
+if (S.hero3d && !S.showreel && !reduce) {
+  const hero = $(".hero");
+  const fits = () => matchMedia("(min-width: 861px) and (hover: hover) and (pointer: fine)").matches;
+  const lowPower = () => {
+    const n = navigator, c = n.connection;
+    return (c && (c.saveData || /(^|-)2g$/.test(c.effectiveType || ""))) || (n.deviceMemory && n.deviceMemory < 4) || (n.hardwareConcurrency && n.hardwareConcurrency < 4);
+  };
+  const hasWebGL = () => {
+    try { const gl = document.createElement("canvas").getContext("webgl2") || document.createElement("canvas").getContext("webgl"); gl?.getExtension("WEBGL_lose_context")?.loseContext(); return !!gl; } catch { return false; }
+  };
+  const start = () => {
+    if (!fits() || lowPower() || !hasWebGL()) return;
+    import("./hero3d.js")
+      .then((m) => { m.mount(hero, { onLost: () => setReel(true) }); setReel(false); })
+      .catch((e) => console.warn("3D hero unavailable, keeping the 2D reel.", e));
+  };
+  // Wait for first paint, then idle time, then for the hero to be on screen.
+  const whenVisible = () => { const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { io.disconnect(); start(); } }); io.observe(hero); };
+  const idle = () => (window.requestIdleCallback ? requestIdleCallback(whenVisible, { timeout: 2000 }) : setTimeout(whenVisible, 300));
+  if (document.readyState === "complete") idle(); else addEventListener("load", idle, { once: true });
 }
 
 /* ================= MEMORY GRAPH ================= */

@@ -5,8 +5,9 @@ window.SITE = {
   name: "Shree",
   tagline: "Founder · KraftX · Hypercurated",
   headline: "I build AI products and the brands around them.",
-  intro: "Mechanical engineer from MIT Pune. Took a walking robot to the Robocon nationals, left a corporate job in 2023, and have shipped 54 products since.",
+  intro: "Mechanical engineer from MIT Pune. Took a walking robot to the Robocon nationals, left a corporate job in 2023, and have shipped 57 products since.",
   showreel: "", // drop a URL like "showreel.mp4" here when it's ready
+  hero3d: true, // 3D void hero on desktop (src/hero3d.js). false = always the 2D reel. Mobile, reduced motion and no-WebGL always get the 2D reel.
   ticker: ["Origami", "Robocon", "75 Hard", "KraftX", "Hypercurated", "Ashwathhama", "Stand-up", "Pickleball champ", "First rap", "Digital twin"],
   socials: [
     { label: "Hypercurated", href: "https://www.hypercurated.space" },
@@ -20,7 +21,7 @@ window.SITE = {
    (also served at /prompt). Use confirmed facts only. */
 window.PERSONA = {
   archetype: "An engineer who ships, then does stand-up about it.",
-  bio: "Shree is a mechanical engineer from MIT Pune. In 2019 his Robocon team built a four-legged robot that walks like a horse and took it to the nationals in Delhi. In 2023 he left a corporate job, started KraftX with Prateek and founded Hypercurated. Since then they have shipped 54 products across 10 industries.",
+  bio: "Shree is a mechanical engineer from MIT Pune. In 2019 his Robocon team built a four-legged robot that walks like a horse and took it to the nationals in Delhi. In 2023 he left a corporate job, started KraftX with Prateek and founded Hypercurated. Since then they have shipped 57 products across 10 industries.",
   thinks: [
     "Start from a real problem. He keeps a list of 1,000.",
     "Ship first. Code is cheap and can be rebuilt.",
@@ -130,6 +131,7 @@ window.PROJECTS = [
   { name: "KraftX", year: "2023–", kind: "Company", blurb: "Growth and venture studio for rebels who are also achievers. Engineering, ops, finance and legal under one roof.", tags: ["Founder", "Studio"], href: "https://www.kraftxworks.com" },
   { name: "Hypercurated", year: "2024–", kind: "Platform", blurb: "Feed, community and event hosting in one place, built on the idea that your data belongs to you.", tags: ["Consumer", "Community"], href: "https://www.hypercurated.space" },
   { name: "Ashwathhama", year: "2025", kind: "AI", blurb: "A personal AI system built on Claude. The twin on this site grew out of it.", tags: ["Claude", "Twin"], href: "https://ashwathhama.vercel.app" },
+  { name: "PropOS", year: "2026", kind: "Real estate", blurb: "Operating system for real-estate teams: RERA tracker, WhatsApp CRM inbox, Meta Lead Ads intake, AI lead scoring and agent coaching, 17-source signal intelligence and a land intelligence map.", tags: ["Next.js", "Claude"], href: "https://propos-plum.vercel.app" },
   { name: "Home agent", year: "2026", kind: "AI", blurb: "An agent on WhatsApp with a heartbeat and a sense layer. It runs the lights, speakers and alarms without a browser.", tags: ["Agents", "Automation"], href: "" },
   { name: "Great Urtuu", year: "2019", kind: "Robocon", blurb: "Wheels banned. Our team built a four-legged robot that walks like a horse and climbs a mountain, and took it to the nationals in Delhi.", tags: ["Hardware", "Team"], href: "" },
   { name: "Fish Tank", year: "2024", kind: "Format", blurb: "Business as entertainment. A launch format for founders.", tags: ["Events", "Founders"], href: "https://fish-tank-sigma.vercel.app" }
@@ -178,7 +180,7 @@ window.LINKS = [["t2", "t3"], ["t3", "t1"], ["t4", "t14"], ["t9", "t16"], ["t17"
 window.TWIN = {
   greeting: "I'm Shree's twin. I know the stories he leaves out of interviews. Ask about KraftX, Robocon, stand-up or AI.",
   intents: [
-    { k: ["kraftx", "kx", "company", "agency"], a: "KraftX started in 2023 with Prateek. The first six months tested whether your co-founder shows up. Client one was a local medical store in Pune. Since then, 54 products across 10 industries." },
+    { k: ["kraftx", "kx", "company", "agency"], a: "KraftX started in 2023 with Prateek. The first six months tested whether your co-founder shows up. Client one was a local medical store in Pune. Since then, 57 products across 10 industries." },
     { k: ["hypercurated", "hc", "platform", "events"], a: "Hypercurated is feed, community and event hosting in one place. Your data stays yours, not the algorithm's." },
     { k: ["robot", "robocon", "lab", "mit"], a: "Robocon 2019, theme Great Urtuu. Wheels were banned, so our 30-member, five-branch team at MIT Pune built a four-legged robot that walks like a horse and climbs a mountain, plus a manual robot. I was in second-year Mechanical and made 29 parts runs across Pune that season: Bohri Ali, gear shops, welders. Lab till 3 AM, and we made the nationals in Delhi. It's where I learned how teams actually work." },
     { k: ["standup", "stand-up", "comedy", "joke", "funny"], a: "250 people, 19 minutes, one set. Good comedy needs context on every topic and a step ahead of the room. Tell me your job if you want a roast." },

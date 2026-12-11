@@ -29,6 +29,7 @@ window.VENTURES = [
   { name: "JobBot", industry: "ai", type: "experiment", year: "2025", blurb: "AI job scanner and auto-applier for LinkedIn, Indeed, Naukri and Internshala.", stack: "Chrome extension · Claude", href: "" },
   { name: "Kurukshetra", industry: "ai", type: "venture", year: "2025", blurb: "Edge AI video analytics for tennis, padel and pickleball. Upload a fixed-camera match, mark the court, get player movement metrics.", stack: "Python · computer vision", href: "" },
   { name: "LinkedIn AutoPilot", industry: "ai", type: "experiment", year: "2026", blurb: "Researches a topic across Reddit, YouTube and TikTok, then writes a ready-to-post LinkedIn post.", stack: "Python · AI", href: "" },
+  { name: "AI Umpire", industry: "ai", type: "experiment", year: "2026", blurb: "Cricket umpire on a phone camera: team setup, toss, overs and live scoring, with AI decisions from YOLO, Gemini Vision and MediaPipe tracking. Camera calibration and rule presets built in.", stack: "React Native · Expo · computer vision", href: "" },
   { name: "Campaign OS", industry: "ai", type: "client", year: "2026", blurb: "Weekly campaign tracker with a task rail, results log and playbook. Reseedable for any brand.", stack: "HTML · Postgres", href: "https://anantara-campaign-os.vercel.app" },
 
   // Media, Film & Entertainment
@@ -36,9 +37,11 @@ window.VENTURES = [
   { name: "Fish Tank", industry: "media", type: "venture", year: "2024", blurb: "Business meets entertainment. An end-to-end launchpad for talented founders.", stack: "Format · Events", href: "https://fish-tank-sigma.vercel.app" },
   { name: "Mirch Masala Studios", industry: "media", type: "venture", year: "2025", blurb: "Meme-first, bold content marketing. MG Road's marketing mafia.", stack: "Next.js", href: "https://mirch-masala-studios.vercel.app", links: {instagram: "https://www.instagram.com/onlymmsofficial/", facebook: "https://www.facebook.com/people/OnlyMms/61575574449959/"} },
   { name: "GRRR Nights", industry: "media", type: "venture", year: "2026", blurb: "Underground night format in Mumbai, from showflow to graffiti promos.", stack: "Events", href: "" },
+  { name: "ReelMatch", industry: "media", type: "experiment", year: "2026", blurb: "Give it a reference reel. It indexes your phone gallery, matches a clip to each shot and assembles the same edit. Built natively for iOS and in React Native.", stack: "Swift · SwiftUI · Core Data · React Native", href: "" },
   { name: "18Fanz", industry: "media", type: "client", year: "2026", blurb: "Fan-economy platform. KraftX wrote the MVP and the product plan.", stack: "Product · MVP", href: "" },
 
   // Consumer & Community
+  { name: "Noven", industry: "community", type: "venture", year: "2026", blurb: "Brand built and run from day one as CEO.", stack: "Brand · Growth", href: "https://www.trynoven.com" },
   { name: "Hypercurated", industry: "community", type: "venture", year: "2024–", blurb: "Feed, community and event hosting in one place, built on the idea that your data belongs to you.", stack: "Web · Mobile", href: "https://www.hypercurated.space" },
   { name: "Aadhyatmik Niwas", industry: "community", type: "venture", year: "2025", blurb: "Site for a spiritual retreat: stays and daily practice.", stack: "React · Vite", href: "https://spiritual-website-lime.vercel.app" },
   { name: "Anonymous Chat", industry: "community", type: "experiment", year: "2025", blurb: "Real-time anonymous group chat and reviews, designed for privacy.", stack: "Next.js", href: "https://anonymous-chat-app-three.vercel.app" },
@@ -57,7 +60,7 @@ window.VENTURES = [
   // Finance & Real Estate
   { name: "Kuvera Kapital", industry: "finance", type: "venture", year: "2025", blurb: "Realty and capital advisory.", stack: "Next.js", href: "https://kuvera-pied.vercel.app" },
   { name: "IB OS", industry: "finance", type: "venture", year: "2026", blurb: "Investment-banking OS: deal management, workflows and AI-generated documents for IB, PE and wealth firms.", stack: "TypeScript · AI", href: "" },
-  { name: "PropOS", industry: "finance", type: "venture", year: "2026", blurb: "Operating system for real-estate teams: leads, proposals and pipeline.", stack: "TypeScript", href: "https://propos-plum.vercel.app" },
+  { name: "PropOS", industry: "finance", type: "venture", year: "2026", blurb: "Operating system for real-estate teams: RERA tracker, WhatsApp CRM inbox, Meta Lead Ads intake, AI lead scoring and agent coaching, 17-source signal intelligence with zone intel, a land pipeline and intelligence map, plus NRI and stamp-duty calculators.", stack: "Next.js · Supabase · Claude · Twilio", href: "https://propos-plum.vercel.app" },
   { name: "Auris Residences", industry: "finance", type: "client", year: "2026", blurb: "Launch page for luxury 4 and 5 BHK apartments in Dubai.", stack: "HTML", href: "https://dubai-residences.vercel.app" },
   { name: "Skyline Haven", industry: "finance", type: "client", year: "2025", blurb: "Real-estate showcase site for Bunty Group.", stack: "React", href: "https://bunty-group.vercel.app" },
   { name: "Bombay House", industry: "finance", type: "client", year: "2026", blurb: "AI growth pitch for a luxury property brand.", stack: "Strategy", href: "" },
