@@ -15,11 +15,10 @@ if (window.VENTURES) {
     [V.length, "Products since 2023", "projects.html"],
     [inds.size, "Industries", "projects.html"],
     [V.filter((v) => v.type === "venture").length, "Own ventures", "projects.html"],
-    [V.filter((v) => v.type === "client").length, "Client builds", "projects.html"],
-    [250, "People held 19 min on stage", ""]
+    [V.filter((v) => v.type === "client").length, "Client builds", "projects.html"]
   ];
   const bar = (n) => { const w = Math.max(1, Math.round(Math.min(1, n / 54) * 14)); return `<i aria-hidden="true">${"█".repeat(w)}${"░".repeat(14 - w)}</i>`; };
-  $("#proof").innerHTML = stats.map(([n, l, h]) => h ? `<a href="${h}"><b>${n}</b>${bar(n)}<span>${l}</span></a>` : `<div><b>${n}</b>${bar(n === 250 ? 19 : n)}<span>${l}</span></div>`).join("");
+  $("#proof").innerHTML = stats.map(([n, l, h]) => `<a href="${h}"><b>${n}</b>${bar(n)}<span>${l}</span></a>`).join("");
 }
 
 if (S.showreel) {
